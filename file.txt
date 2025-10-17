@@ -1,0 +1,3 @@
+Initial version
+made incremental changes to GitHub Repository through Visual Studio Code IDE
+
